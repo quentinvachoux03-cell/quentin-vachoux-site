@@ -1,0 +1,43 @@
+.video-placeholder {
+  width: 100%;
+  background: #0a0908;
+  border: 2px dashed rgba(232, 228, 220, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.video-placeholder__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.video-placeholder__icon {
+  font-size: 36px;
+  opacity: 0.45;
+  line-height: 1;
+}
+
+.video-placeholder__label {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 220, 0.6);
+}
+
+.video-placeholder__hint {
+  font-size: 10px;
+  font-family: 'Courier New', Courier, monospace;
+  color: rgba(232, 228, 220, 0.3);
+  background: rgba(232, 228, 220, 0.06);
+  padding: 5px 12px;
+  border-radius: 2px;
+  border: 0.5px solid rgba(232, 228, 220, 0.12);
+  white-space: pre;
+}
